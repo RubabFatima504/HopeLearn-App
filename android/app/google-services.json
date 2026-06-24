@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "458293183950",
+    "firebase_url": "https://hopelearn-app-default-rtdb.firebaseio.com",
+    "project_id": "hopelearn-app",
+    "storage_bucket": "hopelearn-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:458293183950:android:8f809171d2a89b9e52579f",
+        "android_client_info": {
+          "package_name": "com.example.hopelearn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEzFOUG2C6tg8KZXvPM7XoPK5VfU8Qgy8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
