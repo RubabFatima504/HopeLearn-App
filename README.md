@@ -23,14 +23,14 @@ HopeLearn is a bilingual (English/Urdu) AI-assisted mobile learning app designed
 
 ## Screenshots
 
-```
-![Home Screen](screenshots/home.png)
-![Game Example](screenshots/remember_pattern_game.png)
-![Game Example](screenshots/senses_game.png)
-![Game Example](screenshots/game_home_screen.png)
-![Parent Dashboard](screenshots/dashboard.png)
-![Child Dashboard](screenshots/dashboard.png)
-```
+
+![Splash Screen](screenshots\splash_screen.jpeg)
+![Game Example](screenshots\remember_pattern.jpeg)
+![Game Example](screenshots\senses.jpeg)
+![Game Example](screenshots\game_home_screen.jpeg)
+![Parent Dashboard](screenshots\parental_dashboard.jpeg)
+![Child Dashboard](screenshots\child_dashboard.jpeg)
+
 
 ## Demo
 
